@@ -6,6 +6,11 @@
 
 - [next steps](https://github.com/sixuanhan/software_engineering_database/wiki/next-steps)
 
+**database design**
+
+- [EER](https://github.com/sixuanhan/software_engineering_database/wiki/EER)
+
+- [Database Design, Cleaning and Import Plan](https://github.com/sixuanhan/software_engineering_database/wiki/Database-Design,-Cleaning-and-Import-Plan)
 
 **milestones**
 
