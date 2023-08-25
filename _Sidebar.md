@@ -12,6 +12,8 @@
 
 - [Database Design, Cleaning and Import Plan](https://github.com/sixuanhan/software_engineering_database/wiki/Database-Design,-Cleaning-and-Import-Plan)
 
+- [queries](https://github.com/sixuanhan/software_engineering_database/wiki/queries)
+
 **milestones**
 
 - [milestone 2](https://github.com/sixuanhan/software_engineering_database/wiki/milestone-2)
